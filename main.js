@@ -130,10 +130,10 @@ if (noteNextBtn) {
   });
 }
 
-/* ── Theme Toggle (Warm Light / Editorial Dark) ── */
+/* ── Theme Toggle (Editorial Dark Default / Warm Light) ── */
 const themeToggle = document.getElementById('themeToggle');
 const themeIcon = document.getElementById('themeIcon');
-const savedTheme = localStorage.getItem('portfolio-theme');
+const savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
 
 function applyTheme(theme) {
   if (theme === 'dark') {
@@ -145,7 +145,7 @@ function applyTheme(theme) {
   }
 }
 
-if (savedTheme) applyTheme(savedTheme);
+applyTheme(savedTheme);
 
 if (themeToggle) {
   themeToggle.addEventListener('click', () => {
