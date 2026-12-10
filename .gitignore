@@ -1,0 +1,7 @@
+# Private personal files (excluded from GitHub repo)
+profile.png
+profile.jpg
+Srujalkumar_Patel_Resume.pdf
+
+# macOS system files
+.DS_Store

@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srujalkumar Patel — AI/ML Engineer</title>
+  <meta name="description" content="Srujalkumar Patel is an AI/ML Engineer and B.Tech Computer Science Student at CHARUSAT, Changa, Gujarat, India. Exploring Machine Learning, Generative AI, LLMs, and RAG." />
+  <meta name="keywords" content="Srujalkumar Patel, AI/ML Engineer, Machine Learning, Python, FastAPI, Flask, RAG, CHARUSAT, Portfolio" />
+  <meta property="og:title" content="Srujalkumar Patel — AI/ML Engineer" />
+  <meta property="og:description" content="Exploring AI. Engineering the Future. AI/ML Engineer | B.Tech Computer Science Student at CHARUSAT." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-status">
+        <span class="status-dot"></span>
+        <span>Now Building <strong>AI &amp; ML Systems</strong></span>
+      </div>
+
+      <div class="nav-center">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About Me</a>
+        <button type="button" class="nav-avatar-btn" id="navAvatarBtn" aria-label="View profile photo" title="Click to enlarge photo">
+          <img
+            src="profile.png"
+            alt="Srujalkumar Patel"
+            class="nav-avatar-img"
+            onerror="this.style.display='none';document.getElementById('navAvatarFallback').style.display='flex'"
+          />
+          <span class="nav-avatar-fallback" id="navAvatarFallback">SP</span>
+        </button>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle Dark/Light Theme">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+        <a href="#contact" class="nav-cta-pill">
+          <span>Contact</span>
+          <span class="pill-dot"><i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+        <button class="mobile-btn" id="mobileBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#home" class="nav-link" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About Me</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <div class="hero-stage">
+      <!-- Giant Background Display Wordmark -->
+      <div class="hero-wordmark" aria-hidden="true">
+        <span class="wm-first">SRUJAL</span>
+        <span class="wm-last">PATEL</span>
+      </div>
+
+      <!-- Left Column -->
+      <div class="hero-left">
+        <div class="hero-roles">
+          <span id="typedOutput">AI/ML Engineer</span><span class="type-cursor">|</span>
+        </div>
+        <h1 class="hero-headline">
+          Exploring AI.<br />
+          Engineering the<br />
+          Future.
+        </h1>
+        <div class="hero-rule"></div>
+        <p class="hero-desc">
+          AI/ML Engineer &amp; B.Tech Computer Science Student at CHARUSAT, Changa (2024–2028) · CGPA: 7.12/10.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary">
+            <span>View Projects</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="Srujalkumar_Patel_Resume.pdf" class="btn btn-outline" id="ctaResume" download="Srujalkumar_Patel_Resume.pdf">
+            <span>Download Resume</span>
+            <i class="fa-solid fa-file-arrow-down"></i>
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/isrujalpatel" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span class="sep">/</span>
+          <a href="https://linkedin.com/in/isrujalpatel" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span class="sep">/</span>
+          <a href="https://leetcode.com/u/isrujalpatel/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+          <span class="sep">/</span>
+          <a href="mailto:officialsrujal@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="hero-right">
+        <!-- Top Right: Featured Project Switcher Card -->
+        <div class="featured-mini" id="featuredMini">
+          <div class="fm-preview">
+            <div class="fm-cover" id="fmCover">
+              <span id="fmCoverTitle">Data<br />Xpert</span>
+              <span class="fm-cover-meta" id="fmCoverNum">01 / 03</span>
+            </div>
+            <div class="fm-info">
+              <h4 id="fmTitle">DataXpert</h4>
+              <p id="fmDesc">AI-Assisted Business Data Analytics Platform built with Flask, Pandas &amp; Supabase.</p>
+            </div>
+          </div>
+          <div class="fm-footer">
+            <div>
+              <div class="fm-label" id="fmLabel">Featured Project</div>
+              <div class="fm-tags" id="fmTags">Python / Flask / Supabase</div>
+            </div>
+            <button class="fm-next-btn" id="fmNextBtn" aria-label="Next featured project" title="Next Project">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Bottom Right: Interactive Note Card -->
+        <div class="note-card">
+          <div class="note-top">
+            <span class="note-eyebrow">A note on building</span>
+            <button class="note-seal-btn" id="noteNextBtn" title="Next note">
+              <span>Next<br />Note</span>
+            </button>
+          </div>
+          <div class="note-body">
+            <span class="note-greeting">Current focus,</span>
+            <span id="noteOutput">I build practical AI, Machine Learning, and RAG solutions for real-world problems.</span><span class="type-cursor">|</span>
+          </div>
+          <div class="note-bottom">
+            <span id="noteCounter">NOTE 01 / 04</span>
+            <span>CHARUSAT · 2024–2028</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT, EXPERIENCE & EDUCATION ═══ -->
+  <section class="about-sec sec-pad" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div data-reveal>
+          <div class="sec-head" style="margin-bottom: 1.5rem;">
+            <span class="sec-tag">01 · About Me</span>
+            <h2 class="sec-heading">Practical AI,<br />clean engineering.</h2>
+          </div>
+          <p class="about-body">
+            I am a Computer Science undergraduate at CHARUSAT, passionate about Artificial Intelligence and Machine Learning.
+            I enjoy building practical, technology-driven solutions that solve real-world problems. My interests include
+            Machine Learning, Generative AI, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG).
+            I continuously explore new technologies, develop hands-on projects, and improve my problem-solving and software development skills.
+          </p>
+          <div class="stats-row">
+            <div>
+              <span class="stat-num" data-count="3">3</span><span class="stat-num stat-suf">+</span>
+              <span class="stat-lbl">Featured Projects</span>
+            </div>
+            <div>
+              <span class="stat-num" data-count="350">350</span><span class="stat-num stat-suf">+</span>
+              <span class="stat-lbl">LeetCode Solved</span>
+            </div>
+            <div>
+              <span class="stat-num">7.12</span><span class="stat-num stat-suf">/10</span>
+              <span class="stat-lbl">B.Tech CGPA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-col" data-reveal>
+          <div class="ed-card">
+            <div class="ed-meta">
+              <span>Internship Experience</span>
+              <span>5 Dec 2025 – 5 Jan 2026</span>
+            </div>
+            <h4>Machine Learning Intern — Mindenous Edutech</h4>
+            <p>Bengaluru, India</p>
+          </div>
+
+          <div class="ed-card">
+            <div class="ed-meta">
+              <span>Education</span>
+              <span>2024 – 2028</span>
+            </div>
+            <h4>Bachelor of Technology (B.Tech) · Computer Science</h4>
+            <p>CHARUSAT — Changa, Gujarat, India · CGPA: 7.12/10</p>
+          </div>
+
+          <div class="ed-card">
+            <div class="ed-meta">
+              <span>Career Goal</span>
+              <span>Open to Opportunities</span>
+            </div>
+            <h4>AI/ML Internships &amp; Software Engineering Roles</h4>
+            <p>Focused on Machine Learning, Generative AI, LLMs, RAG, and Python backend systems.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TECHNICAL SKILLS ═══ -->
+  <section class="skills-sec sec-pad" id="skills">
+    <div class="container">
+      <div class="sec-head" data-reveal>
+        <span class="sec-tag">02 · Technical Skills</span>
+        <h2 class="sec-heading">Tools &amp; Stack</h2>
+        <p class="sec-sub">Core languages, AI/ML frameworks, backend systems, databases, and developer tooling.</p>
+      </div>
+
+      <div class="skills-grid" data-reveal>
+        <div class="skill-card">
+          <div class="skill-head">
+            <h3>Programming Languages</h3>
+            <span class="skill-ico"><i class="fa-solid fa-code"></i></span>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">C++</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">SQL</span>
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-head">
+            <h3>AI / Machine Learning</h3>
+            <span class="skill-ico"><i class="fa-solid fa-brain"></i></span>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Machine Learning</span>
+            <span class="skill-pill">Pandas</span>
+            <span class="skill-pill">NumPy</span>
+            <span class="skill-pill">RAG</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-head">
+            <h3>Backend Development</h3>
+            <span class="skill-ico"><i class="fa-solid fa-server"></i></span>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Flask</span>
+            <span class="skill-pill">FastAPI</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-head">
+            <h3>Database &amp; Platforms</h3>
+            <span class="skill-ico"><i class="fa-solid fa-database"></i></span>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Supabase</span>
+            <span class="skill-pill">MongoDB</span>
+            <span class="skill-pill">Vercel</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-head">
+            <h3>Developer Tools</h3>
+            <span class="skill-ico"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Git</span>
+            <span class="skill-pill">GitHub</span>
+            <span class="skill-pill">VS Code</span>
+            <span class="skill-pill">Jupyter Notebook</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FEATURED PROJECTS ═══ -->
+  <section class="projects-sec sec-pad" id="projects">
+    <div class="container">
+      <div class="sec-head" data-reveal>
+        <span class="sec-tag">03 · Featured Projects</span>
+        <h2 class="sec-heading">Selected Work</h2>
+        <p class="sec-sub">Practical systems across AI analytics, full-stack web apps, ML regression, and web scraping.</p>
+      </div>
+
+      <div class="proj-grid" data-reveal>
+        <article class="proj-card">
+          <div>
+            <div class="proj-top">
+              <span class="proj-num">01</span>
+              <span>AI Analytics</span>
+            </div>
+            <h3>DataXpert</h3>
+            <div class="proj-subtitle">AI-Assisted Business Data Analytics Platform</div>
+            <p class="proj-desc">
+              A business analytics platform designed to help users analyze business data, monitor important metrics,
+              visualize insights, and interact with their data through AI-assisted analysis.
+            </p>
+          </div>
+          <div class="p-tags">
+            <span class="p-tag">Python</span>
+            <span class="p-tag">Flask</span>
+            <span class="p-tag">Pandas</span>
+            <span class="p-tag">NumPy</span>
+            <span class="p-tag">Supabase</span>
+            <span class="p-tag">JavaScript</span>
+            <span class="p-tag">Chart.js</span>
+          </div>
+          <div class="p-btns">
+            <a href="https://dataxpert.dev" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i><span>Live Demo</span>
+            </a>
+            <a href="https://github.com/PRINCE-24CS072/DataXpert" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <i class="fa-brands fa-github"></i><span>GitHub</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div>
+            <div class="proj-top">
+              <span class="proj-num">02</span>
+              <span>Full-Stack System</span>
+            </div>
+            <h3>Smart E-Print</h3>
+            <div class="proj-subtitle">Smart Online Printing Management System</div>
+            <p class="proj-desc">
+              A full-stack printing management solution allowing customers to upload documents, submit printing requests,
+              and track orders. Includes an administrative dashboard and a Windows-based printing agent for local printer integration.
+            </p>
+          </div>
+          <div class="p-tags">
+            <span class="p-tag">Python</span>
+            <span class="p-tag">FastAPI</span>
+            <span class="p-tag">JavaScript</span>
+            <span class="p-tag">Windows Print Agent</span>
+            <span class="p-tag">Vercel</span>
+            <span class="p-tag">Render</span>
+          </div>
+          <div class="p-btns">
+            <a href="https://smart-e-print.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i><span>Live Demo</span>
+            </a>
+            <a href="https://github.com/isrujalpatel/Smart-e-Print" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <i class="fa-brands fa-github"></i><span>GitHub</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div>
+            <div class="proj-top">
+              <span class="proj-num">03</span>
+              <span>Frontend</span>
+            </div>
+            <h3>AgriCare</h3>
+            <div class="proj-subtitle">Agriculture and Pesticide Shopping Platform</div>
+            <p class="proj-desc">
+              A frontend-based agriculture shopping platform designed to provide an accessible interface for browsing
+              agricultural products and pesticide-related offerings.
+            </p>
+          </div>
+          <div class="p-tags">
+            <span class="p-tag">HTML</span>
+            <span class="p-tag">CSS</span>
+            <span class="p-tag">JavaScript</span>
+          </div>
+          <div class="p-btns">
+            <a href="https://isrujalpatel.github.io/AgriCare/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i><span>Live Demo</span>
+            </a>
+            <a href="https://github.com/isrujalpatel/AgriCare" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <i class="fa-brands fa-github"></i><span>GitHub</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CERTIFICATIONS & ACHIEVEMENTS ═══ -->
+  <section class="ach-sec sec-pad" id="achievements">
+    <div class="container">
+      <div class="sec-head" data-reveal>
+        <span class="sec-tag">04 · Milestones</span>
+        <h2 class="sec-heading">Certifications &amp; Achievements</h2>
+      </div>
+
+      <div class="ach-grid" data-reveal>
+        <div class="ach-card">
+          <span class="ach-tag">Certification</span>
+          <h4>Data Analytics</h4>
+          <p>Mindenious</p>
+        </div>
+        <div class="ach-card">
+          <span class="ach-tag">Hackathon</span>
+          <h4>HackOut 2024</h4>
+          <p>Hackathon participant &amp; builder</p>
+        </div>
+        <div class="ach-card">
+          <span class="ach-tag">Hackathon · Offline Round</span>
+          <h4>HackOut 2026</h4>
+          <p>Selected for the offline round at DAU Gandhinagar</p>
+        </div>
+        <div class="ach-card">
+          <span class="ach-tag">Hackathon</span>
+          <h4>AI Agent Hackathon</h4>
+          <p>Product Space — Scraper Tracer project</p>
+        </div>
+        <div class="ach-card">
+          <span class="ach-tag">Problem Solving</span>
+          <h4>350+ LeetCode Problems</h4>
+          <p>Consistent algorithmic &amp; data structures practice</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="contact-sec sec-pad" id="contact">
+    <div class="container">
+      <div class="sec-head" data-reveal>
+        <span class="sec-tag">05 · Contact</span>
+        <h2 class="sec-heading">Let's Connect</h2>
+        <p class="sec-sub">Open to AI/ML internship opportunities and future software engineering roles.</p>
+      </div>
+
+      <div class="contact-grid" data-reveal>
+        <div class="c-info-col">
+          <div class="c-detail">
+            <div class="c-ico"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <span class="c-lbl">Email</span>
+              <a href="mailto:officialsrujal@gmail.com" class="c-val">officialsrujal@gmail.com</a>
+            </div>
+          </div>
+          <div class="c-detail">
+            <div class="c-ico"><i class="fa-brands fa-github"></i></div>
+            <div>
+              <span class="c-lbl">GitHub</span>
+              <a href="https://github.com/isrujalpatel" target="_blank" rel="noopener noreferrer" class="c-val">github.com/isrujalpatel</a>
+            </div>
+          </div>
+          <div class="c-detail">
+            <div class="c-ico"><i class="fa-brands fa-linkedin-in"></i></div>
+            <div>
+              <span class="c-lbl">LinkedIn</span>
+              <a href="https://linkedin.com/in/isrujalpatel" target="_blank" rel="noopener noreferrer" class="c-val">linkedin.com/in/isrujalpatel</a>
+            </div>
+          </div>
+          <div class="c-detail">
+            <div class="c-ico"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div>
+              <span class="c-lbl">University</span>
+              <span class="c-val">CHARUSAT, Changa, Gujarat, India</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="c-form" id="contactForm" action="https://formsubmit.co/officialsrujal@gmail.com" method="POST">
+          <div class="f-row2">
+            <div class="f-grp">
+              <label for="fName">Name</label>
+              <input type="text" id="fName" name="name" placeholder="Your Name" required autocomplete="name" />
+            </div>
+            <div class="f-grp">
+              <label for="fEmail">Email</label>
+              <input type="email" id="fEmail" name="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+          </div>
+          <div class="f-grp">
+            <label for="fSubject">Subject</label>
+            <input type="text" id="fSubject" name="subject" placeholder="AI/ML Internship Opportunity" />
+          </div>
+          <div class="f-grp">
+            <label for="fMsg">Message</label>
+            <textarea id="fMsg" name="message" rows="5" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="submitBtn" style="justify-content:center;">
+            <i class="fa-solid fa-paper-plane"></i><span>Send Message</span>
+          </button>
+          <div class="form-ok" id="formOk" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="ft-brand">SRUJAL</p>
+      <p class="ft-copy">© 2026 Srujalkumar Patel</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Profile Photo Medium Preview Modal -->
+  <div class="photo-modal" id="photoModal" aria-hidden="true" role="dialog" aria-label="Srujalkumar Patel Profile Photo">
+    <div class="photo-modal-card">
+      <button type="button" class="photo-modal-close" id="photoModalClose" aria-label="Close photo preview">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img src="profile.png" alt="Srujalkumar Patel" class="photo-modal-img" />
+      <div class="photo-modal-caption">
+        <strong>Srujalkumar Patel</strong>
+        <span>AI/ML Engineer · CHARUSAT</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
